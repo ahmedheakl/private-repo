@@ -1,0 +1,21 @@
+<document>
+<text><loc_50><loc_100><loc_300><loc_150>This is the first paragraph of the document.</text>
+<picture><loc_50><loc_200><loc_400><loc_350>
+    <caption><loc_50><loc_360><loc_400><loc_380>Figure 1: Sample chart showing data trends</caption>
+</picture>
+<text><loc_50><loc_400><loc_500><loc_450>This paragraph follows the figure and contains additional context.</text>
+<table><loc_50><loc_500><loc_400><loc_600>
+    <caption><loc_50><loc_610><loc_400><loc_630>Table 1: Comparison of different methods</caption>
+    <otsl>
+        <row><cell>Method</cell><cell>Accuracy</cell><cell>Speed</cell></row>
+        <row><cell>A</cell><cell>95%</cell><cell>Fast</cell></row>
+        <row><cell>B</cell><cell>87%</cell><cell>Slow</cell></row>
+    </otsl>
+</table>
+<list><loc_50><loc_650><loc_400><loc_750>
+    <item>First important point to remember</item>
+    <item>Second key insight from the analysis</item>
+    <item>Third conclusion drawn from the data</item>
+</list>
+<text><loc_50><loc_800><loc_500><loc_850>This is the concluding paragraph of the document.</text>
+</document>

@@ -1,0 +1,64 @@
+{
+  "main_text": [
+    {
+      "label": "paragraph",
+      "text": "This is the first paragraph of the document."
+    },
+    {
+      "label": "figure",
+      "image_path": "images/figure.png",
+      "captions": [
+        {
+          "$ref": "#/text/0"
+        }
+      ]
+    },
+    {
+      "label": "paragraph",
+      "text": "This paragraph follows the figure and contains additional context."
+    },
+    {
+      "label": "table",
+      "captions": [
+        {
+          "$ref": "#/text/1"
+        }
+      ]
+    },
+    {
+      "label": "list",
+      "children": [
+        {
+          "$ref": "#/text/2"
+        },
+        {
+          "$ref": "#/text/3"
+        },
+        {
+          "$ref": "#/text/4"
+        }
+      ]
+    },
+    {
+      "label": "paragraph",
+      "text": "This is the concluding paragraph of the document."
+    }
+  ],
+  "text": [
+    {
+      "text": "Figure 1: Sample chart showing data trends"
+    },
+    {
+      "text": "Table 1: Comparison of different methods"
+    },
+    {
+      "text": "First important point to remember"
+    },
+    {
+      "text": "Second key insight from the analysis"
+    },
+    {
+      "text": "Third conclusion drawn from the data"
+    }
+  ]
+}
